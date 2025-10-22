@@ -1,6 +1,12 @@
 [package]
 name = "ape"
 version = "0.1.0"
-edition = "2024"
+edition = "2021"
 
 [dependencies]
+ape_sys = { path = "../ape_sys" }
+thiserror = "1"
+
+[lib]
+name = "ape"
+path = "src/lib.rs"

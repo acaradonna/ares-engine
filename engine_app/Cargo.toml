@@ -1,6 +1,17 @@
 [package]
 name = "engine_app"
 version = "0.1.0"
-edition = "2024"
+edition = "2021"
 
 [dependencies]
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["fmt"] }
+ape = { path = "../ape" }
+
+[lib]
+name = "engine_app"
+path = "src/lib.rs"
+
+[[bin]]
+name = "engine_app_bin"
+path = "src/main.rs"

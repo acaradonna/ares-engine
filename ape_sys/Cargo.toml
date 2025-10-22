@@ -1,6 +1,16 @@
 [package]
 name = "ape_sys"
 version = "0.1.0"
-edition = "2024"
+edition = "2021"
+
+[build-dependencies]
+cc = "1.1"
+cmake = "0.1"
+bindgen = { version = "0.70", default-features = false, features = ["runtime"] }
 
 [dependencies]
+cty = "0.2"
+
+[features]
+# Allow consumers to point to a sibling checkout of physics
+physics-path = []
