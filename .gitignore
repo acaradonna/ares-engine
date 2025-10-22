@@ -1,0 +1,10 @@
+# Ignore build outputs
+/target/
+**/target/
+# CMake build dirs
+**/out/build/
+**/out/lib/
+# OS/editor junk
+.DS_Store
+.idea/
+.vscode/
