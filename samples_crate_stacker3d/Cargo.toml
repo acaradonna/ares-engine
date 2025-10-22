@@ -1,6 +1,24 @@
 [package]
 name = "samples_crate_stacker3d"
 version = "0.1.0"
-edition = "2024"
+edition = "2021"
 
 [dependencies]
+bevy_ecs = "0.14"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["fmt"] }
+
+[dependencies.engine_app]
+path = "../engine_app"
+
+[dependencies.engine_ecs]
+path = "../engine_ecs"
+
+[dependencies.engine_physics]
+path = "../engine_physics"
+
+[dependencies.engine_render_wgpu]
+path = "../engine_render_wgpu"
+
+[dependencies.engine_input_winit]
+path = "../engine_input_winit"
