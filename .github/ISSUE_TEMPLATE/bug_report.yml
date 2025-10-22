@@ -1,0 +1,12 @@
+name: Bug report
+description: File a bug report
+title: "[bug] "
+labels: [bug]
+body:
+  - type: textarea
+    id: desc
+    attributes:
+      label: Description
+      description: What happened?
+    validations:
+      required: true

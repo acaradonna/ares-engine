@@ -1,0 +1,11 @@
+name: Tech debt
+description: Internal refactor or cleanup
+title: "[chore] "
+labels: [chore]
+body:
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+    validations:
+      required: true
