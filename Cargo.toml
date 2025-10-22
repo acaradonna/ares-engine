@@ -1,0 +1,15 @@
+[workspace]
+members = [
+  "engine_app",
+  "engine_ecs",
+  "engine_math",
+  "engine_render_wgpu",
+  "engine_input_winit",
+  "engine_assets",
+  "ape_sys",
+  "ape",
+  "engine_physics",
+  "engine_debug",
+  "samples_crate_stacker3d"
+]
+resolver = "2"
