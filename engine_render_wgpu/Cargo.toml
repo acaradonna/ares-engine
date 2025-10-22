@@ -1,6 +1,17 @@
 [package]
 name = "engine_render_wgpu"
 version = "0.1.0"
-edition = "2024"
+edition = "2021"
 
 [dependencies]
+wgpu = { version = "0.20", features = ["glsl"] }
+winit = "0.29"
+pollster = "0.3"
+
+[lib]
+name = "engine_render_wgpu"
+path = "src/lib.rs"
+
+[[bin]]
+name = "wgpu_triangle"
+path = "src/main.rs"
