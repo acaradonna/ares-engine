@@ -4,6 +4,7 @@ version = "0.1.0"
 edition = "2021"
 
 [dependencies]
+engine_ecs = { path = "../engine_ecs" }
 tracing = "0.1"
 tracing-subscriber = { version = "0.3", features = ["fmt"] }
 ape = { path = "../ape" }
